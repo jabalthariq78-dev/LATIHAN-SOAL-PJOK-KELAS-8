@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CBT SOAL UJIAN PJOK KELAS VIII - SMP Hang Tuah 1 Surabaya</title>
+    <title>CBT SOAL LATIHAN PJOK KELAS VIII - SMP Hang Tuah 1 Surabaya</title>
     <!-- Tailwind CSS via CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter -->
@@ -100,7 +100,7 @@
                 </div>
             </div>
 
-            <!-- Info Timer / Status Ujian -->
+            <!-- Info Timer / Status LATSOL -->
             <div id="headerExamStatus" class="hidden items-center gap-3">
                 <div class="hidden md:block text-right">
                     <div id="headerStudentName" class="text-xs font-bold text-white truncate max-w-[190px]">Nama Siswa</div>
@@ -128,8 +128,8 @@
                 <div class="bg-sky-50 border-b border-sky-100 px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <div>
                         <p class="text-xs font-bold uppercase tracking-wider text-sky-700">Yayasan Hang Tuah Cabang Surabaya</p>
-                        <h2 class="text-xl font-bold text-[#0A2540]">Identitas Peserta UJIAN</h2>
-                        <p class="text-sm text-slate-600 mt-0.5">Lengkapi data diri Anda sebelum memulai ujian Pendidikan Jasmani Kelas VIII.</p>
+                        <h2 class="text-xl font-bold text-[#0A2540]">Identitas Peserta</h2>
+                        <p class="text-sm text-slate-600 mt-0.5">Lengkapi data diri Anda sebelum memulai LATSOL Pendidikan Jasmani Kelas VIII.</p>
                     </div>
                     <div class="flex items-center gap-2 text-xs font-semibold text-sky-800 bg-sky-100 px-3 py-2 rounded-xl self-start sm:self-auto">
                         <svg class="w-4 h-4 text-sky-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -234,7 +234,7 @@
 
                             <button type="submit"
                                 class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-[#0A2540] to-[#0284C7] hover:from-[#0F3863] hover:to-[#0369A1] text-white font-bold text-base shadow-lg shadow-sky-900/20 transition transform active:scale-[0.99] flex items-center justify-center gap-2">
-                                <span>Mulai Ujian Sekarang</span>
+                                <span>Mulai LATSOL Sekarang</span>
                                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
                                 </svg>
@@ -245,7 +245,7 @@
             </div>
         </section>
 
-        <!-- ==================== 2. ANTARMUKA UJIAN CBT ==================== -->
+        <!-- ==================== 2. ANTARMUKA LATSOL CBT ==================== -->
         <section id="examView" class="hidden">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
@@ -348,14 +348,14 @@
                             </div>
                         </div>
 
-                        <!-- Tombol Selesai Ujian -->
+                        <!-- Tombol Selesai LATIHAN SOAL -->
                         <div class="mt-5 pt-4 border-t border-slate-200">
                             <button type="button" onclick="openFinishConfirmModal()"
                                 class="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md shadow-emerald-900/15 transition flex items-center justify-center gap-2">
                                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
                                 </svg>
-                                Selesai & Kumpulkan Ujian
+                                Selesai & Kumpulkan LATSOL
                             </button>
                         </div>
                     </div>
@@ -370,9 +370,9 @@
                 <div class="bg-gradient-to-r from-[#0A2540] to-[#0284C7] text-white px-6 py-5 flex flex-wrap items-center justify-between gap-4">
                     <div>
                         <span id="resultModeBadge" class="inline-block text-xs font-bold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full mb-1">
-                            Laporan Hasil UJIAN
+                            Laporan Hasil LATSOL
                         </span>
-                        <h2 class="text-xl sm:text-2xl font-extrabold">Hasil Ujian PJOK Kelas VIII</h2>
+                        <h2 class="text-xl sm:text-2xl font-extrabold">Hasil LATSOL PJOK Kelas VIII</h2>
                     </div>
                     <div class="flex items-center gap-2 no-print">
                         <button type="button" onclick="window.print()"
@@ -396,7 +396,7 @@
                     <!-- Grid Identitas & Skor (Siswa) -->
                     <div id="studentSummaryGrid" class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
                         <div class="md:col-span-7 bg-slate-50 rounded-2xl p-5 border border-slate-200 space-y-2.5">
-                            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Data Peserta UJIAN Ganjil</h3>
+                            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Data Peserta LATSOL Ganjil</h3>
                             <div class="grid grid-cols-3 gap-2 text-sm">
                                 <span class="text-slate-500 font-medium">Nama Siswa</span>
                                 <span id="resName" class="col-span-2 font-bold text-slate-800">: -</span>
@@ -432,7 +432,7 @@
                         <div class="text-xs sm:text-sm text-amber-900 space-y-1">
                             <p class="font-bold">Bukti Selesai SOAL LATIHAN PJOK KELAS 8 GANJIL</p>
                             <p class="text-amber-800 leading-relaxed">
-                                Jawaban Anda telah berhasil direkam oleh sistem. Demi menjaga kerahasiaan dan integritas pelaksanaan asesmen, <strong>kunci jawaban serta rincian pembahasan soal disembunyikan</strong> dari layar peserta. Silakan cetak atau simpan halaman ini sebagai bukti telah menyelesaikan ujian.
+                                Jawaban Anda telah berhasil direkam oleh sistem. Demi menjaga kerahasiaan dan integritas pelaksanaan asesmen, <strong>kunci jawaban serta rincian pembahasan soal disembunyikan</strong> dari layar peserta. Silakan cetak atau simpan halaman ini sebagai bukti telah menyelesaikan LATSOL.
                             </p>
                         </div>
                     </div>
@@ -443,7 +443,7 @@
             <div id="teacherReviewSection" class="hidden bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden print-shadow-none">
                 <div class="bg-slate-50 border-b border-slate-200 px-6 py-4 flex flex-wrap items-center justify-between gap-3">
                     <div>
-                        <h3 class="text-lg font-bold text-[#0A2540]">Daftar Soal & Kunci Jawaban Resmi UJIAN Ganjil (40 Nomor)</h3>
+                        <h3 class="text-lg font-bold text-[#0A2540]">Daftar Soal & Kunci Jawaban Resmi LATSOL PJOK (40 Nomor)</h3>
                         <p class="text-xs text-slate-500">Tampilan khusus Mode Guru SMP Hang Tuah 1 Surabaya.</p>
                     </div>
                 </div>
@@ -458,7 +458,7 @@
 
     <!-- ==================== FOOTER ==================== -->
     <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-500 no-print mt-auto">
-        <p>© 2026 Yayasan Hang Tuah Cabang Surabaya • SMP Hang Tuah 1 Surabaya • UJIAN Ganjil PJOK Kelas VIII</p>
+        <p>© 2026 Yayasan Hang Tuah Cabang Surabaya • SMP Hang Tuah 1 Surabaya • LATIHAN SOAL PJOK Kelas VIII</p>
     </footer>
 
     <!-- ==================== CUSTOM MODALS (Pengganti alert/confirm) ==================== -->
@@ -484,7 +484,7 @@
         </div>
     </div>
 
-    <!-- 2. Modal Konfirmasi Selesai Ujian -->
+    <!-- 2. Modal Konfirmasi Selesai -->
     <div id="confirmModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
         <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200">
             <div class="flex items-center gap-3 mb-3">
@@ -493,7 +493,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
                     </svg>
                 </div>
-                <h3 class="text-lg font-bold text-slate-900">Konfirmasi Selesai Ujian</h3>
+                <h3 class="text-lg font-bold text-slate-900">Konfirmasi Selesai</h3>
             </div>
             <p id="confirmModalSummary" class="text-sm text-slate-600 leading-relaxed mb-5"></p>
             <div class="flex items-center justify-end gap-3">
@@ -1162,7 +1162,7 @@
             }
         }
 
-        // ==================== MULAI UJIAN & TIMER ====================
+        // ==================== MULAI & TIMER ====================
         document.getElementById('loginForm').addEventListener('submit', function (e) {
             e.preventDefault();
             const name = document.getElementById('studentName').value.trim();
@@ -1502,7 +1502,7 @@
             const btnNext = document.getElementById('btnNext');
             if (state.currentIndex === QUESTIONS.length - 1) {
                 btnNext.innerHTML = `
-                    <span>Selesai Ujian</span>
+                    <span>Selesai</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
                     </svg>
@@ -1597,7 +1597,7 @@
             renderNavigationGrid();
         }
 
-        // ==================== KONFIRMASI & PENILAIAN UJIAN ====================
+        // ==================== KONFIRMASI & PENILAIAN ====================
         function openFinishConfirmModal() {
             const completeCount = QUESTIONS.filter(q => getQuestionAnswerStatus(q) === 'complete').length;
             const partialCount = QUESTIONS.filter(q => getQuestionAnswerStatus(q) === 'partial').length;
@@ -1614,7 +1614,7 @@
             if (doubtCount > 0) {
                 summary += ` Terdapat ${doubtCount} nomor soal yang ditandai ragu-ragu.`;
             }
-            summary += ` Apakah Anda yakin ingin mengakhiri ujian sekarang?`;
+            summary += ` Apakah Anda yakin ingin mengakhiri sekarang?`;
 
             document.getElementById('confirmModalSummary').textContent = summary;
             const modal = document.getElementById('confirmModal');
@@ -1717,7 +1717,7 @@
             const secs = elapsedSeconds % 60;
             const answeredCount = QUESTIONS.filter(q => isQuestionAnswered(q)).length;
 
-            // Tampilkan bukti selesai ujian tanpa membocorkan kunci jawaban
+            // Tampilkan bukti selesai tanpa membocorkan kunci jawaban
             document.getElementById('resultModeBadge').textContent = isAutoSubmit
                 ? 'Waktu Habis • Bukti Selesai '
                 : 'Bukti Selesai SOAL LATIHAN PJOK KELAS 8 GANJIL';
